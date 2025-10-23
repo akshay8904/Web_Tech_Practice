@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset{
+            border: 2px solid black;
+            width: 70px;
+            margin: 50px;
+        }
+        .Parent>h1{
+            background-color: aqua;
+            color: saddlebrown;
+        }
+        .child>h1{
+            background-color: antiquewhite;
+            color: aquamarine;
+        }
+        .Parent h1{
+            background-color: bisque;
+        }
+        .child h1{
+            background-color: yellow;
+            color: red;
+        }
+        .g-Child >h1{
+            background-color: blueviolet;
+            color: yellow;
+        }
+        .child>fieldset{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+
+    <fieldset class="Parent">
+        <h1>Parent</h1>
+        <fieldset class="child">
+            <h1>child</h1>
+            <fieldset class="g-Child">
+                <h1>g-Child</h1>
+                <fieldset class="gr-g-child">
+                    <h1>gr-g-child</h1>
+                </fieldset>
+            </fieldset>
+        </fieldset>
+    </fieldset>
+</body>
+</html>

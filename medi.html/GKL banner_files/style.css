@@ -1,0 +1,892 @@
+/*FONT START*/
+@font-face {
+	font-family: 'BMWTypeNextTT-Bold';
+	src: url("../fonts/BMWTypeNextTT-Bold.eot");
+	src: url("../fonts/BMWTypeNextTT-Bold.eot?#iefix") format("embedded-opentype"),
+		url("../fonts/BMWTypeNextTT-Bold.woff") format("woff"),
+		url("../fonts/BMWTypeNextTT-Bold.ttf") format("truetype");
+	font-display: swap
+}
+
+@font-face {
+	font-family: 'BMWTypeNextTT-Light';
+	src: url("../fonts/BMWTypeNextTT-Light.eot");
+	src: url("../fonts/BMWTypeNextTT-Light.eot?#iefix") format("embedded-opentype"),
+		url("../fonts/BMWTypeNextTT-Light.woff") format("woff"),
+		url("../fonts/BMWTypeNextTT-Light.ttf") format("truetype");
+	font-display: swap
+}
+
+@font-face {
+	font-family: 'BMWTypeNextTT-Thin';
+	src: url("../fonts/BMWTypeNextTT-Thin.woff2") format("woff2"),
+		url("../fonts/BMWTypeNextTT-Thin.woff") format("woff"),
+		url("../fonts/BMWTypeNextTT-Thin.ttf") format("truetype");
+	font-display: swap
+}
+
+@font-face {
+	font-family: 'BMW_iconFont';
+	src: url("../fonts/BMW_iconFont.eot");
+	src: url("../fonts/BMW_iconFont.eot#iefix") format("embedded-opentype"),
+		url("../fonts/BMW_iconFont.woff2") format("woff2"),
+		url("../fonts/BMW_iconFont.ttf") format("truetype"),
+		url("../fonts/BMW_iconFont.woff") format("woff"),
+		url("../fonts/BMW_iconFont.svg") format("svg");
+	font-style: normal;
+	font-weight: normal
+}
+
+::placeholder {
+	/* Chrome, Firefox, Opera, Safari 10.1+ */
+	color: #333;
+	opacity: 1;
+	/* Firefox */
+	font-size: 13px !important;
+}
+
+:-ms-input-placeholder {
+	/* Internet Explorer 10-11 */
+	color: var(--grey);
+	font-size: 13px !important;
+	opacity: .7;
+	/* Firefox */
+}
+
+::-ms-input-placeholder {
+	/* Microsoft Edge */
+	color: var(--grey);
+	font-size: 13px !important;
+	opacity: .7;
+	/* Firefox */
+}
+
+
+.textleft {
+    text-align: left !important;
+}
+.mb0{padding-bottom: 0px !important;}
+.notetxt{
+	font-size: 12px;
+	width: 100%;
+	float: left;
+	text-align: center;
+	padding: 5px 0px 10px;
+}
+.greencolor{
+	color: #3db014 !important;
+}
+.fullborder{
+	background:#ebf3ff;
+	padding: 20px 20px;
+	margin-top: 30px;
+}
+.fullborder .table-striped tbody tr:nth-of-type(odd){
+    background: none !important;
+}
+.fullborder .table-striped tbody tr td{
+	background: none !important;
+}
+.in-icon{
+	width: 15px;
+}
+.boldTable tr td{
+	font-family: 'BMWTypeNextTT-Bold';
+	font-size: 18px;
+	padding-bottom:20px  !important;
+}
+.boldTable tr td:first-child{
+	color: var(--black);
+}
+.boldTable tr td{
+	position: relative;
+}
+.boldTable tbody tr td{
+	padding:20px 0px !important;
+}
+.checkBox_co2{
+	float: left;
+	width: 100%;
+	padding: 10px 5px 0px 0px;
+}
+.checkBox_co2 input{
+	float: left;
+    margin-right: 5px;
+}
+.checkBox_co2 a{
+	float: left;
+    margin-top: -2px;
+}
+
+
+.blinkTxt{
+	animation: blink-text 1s linear infinite;
+}
+
+
+@keyframes blink-text {
+	0% {
+	 color: #8e8e8e;
+	}
+	50% {
+		color: #000;
+	}
+	100% {
+		color: #8e8e8e;
+	}
+}
+#mobile-hamburger {
+	width: 20px;
+	height: 30px;
+	float: left;
+	margin-top: 22px;
+	float: left;
+	position: relative;
+	-webkit-transform: rotate(0deg);
+	-moz-transform: rotate(0deg);
+	-o-transform: rotate(0deg);
+	transform: rotate(0deg);
+	-webkit-transition: .5s ease-in-out;
+	-moz-transition: .5s ease-in-out;
+	-o-transition: .5s ease-in-out;
+	transition: .5s ease-in-out;
+	cursor: pointer;
+}
+
+#mobile-hamburger span {
+	display: block;
+	position: absolute;
+	height: 3px;
+	width: 100%;
+	background: #ffffff;
+	border-radius: 0px;
+	opacity: 1;
+	left: 0;
+	-webkit-transform: rotate(0deg);
+	-moz-transform: rotate(0deg);
+	-o-transform: rotate(0deg);
+	transform: rotate(0deg);
+	-webkit-transition: .25s ease-in-out;
+	-moz-transition: .25s ease-in-out;
+	-o-transition: .25s ease-in-out;
+	transition: .25s ease-in-out;
+}
+
+#mobile-hamburger span:nth-child(1) {
+	top: 0px;
+}
+
+#mobile-hamburger span:nth-child(2) {
+	top: 7px;
+}
+
+#mobile-hamburger span:nth-child(3) {
+	top: 14px;
+}
+
+#mobile-hamburger.open span:nth-child(1) {
+	top: 10px;
+	-webkit-transform: rotate(135deg);
+	-moz-transform: rotate(135deg);
+	-o-transform: rotate(135deg);
+	transform: rotate(135deg);
+}
+
+#mobile-hamburger.open span:nth-child(2) {
+	opacity: 0;
+	left: -60px;
+}
+
+#mobile-hamburger.open span:nth-child(3) {
+	top: 10px;
+	-webkit-transform: rotate(-135deg);
+	-moz-transform: rotate(-135deg);
+	-o-transform: rotate(-135deg);
+	transform: rotate(-135deg);
+}
+
+:root {
+	--font-family: 'Public Sans', sans-serif;
+	--black: #262626;
+	--white: #ffffff;
+	--blue: #1b69d4;
+	--bluehover: #0a57b3;
+	--grey: #8e8e8e;
+}
+
+.grey {
+	color: var(--grey);
+}
+
+.blue {
+	color: var(--blue);
+}
+
+
+body {
+	min-height: 100vh;
+	margin: 0;
+}
+
+
+
+
+
+body,
+html {
+	overflow: visible;
+	font-family: 'BMWTypeNextTT-Light' !important;
+	color: #262626;
+	background: #000000;
+
+}
+
+a {
+	text-decoration: none !important;
+}
+
+a:hover {
+	text-decoration: none;
+}
+
+.hiddenOverflow {
+	overflow: hidden !important;
+}
+
+.topfixed {
+	top: 0px !important
+}
+.content {
+	flex: 1;
+	position: relative;
+}
+.content{width: 100%;float: left;}
+/*COMMON*/
+*,
+::after,
+::before {
+	box-sizing: border-box;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+ul,
+li {
+	list-style: none;
+}
+
+textarea {
+	font-family: 'BMWTypeNextTT-Light';
+	font-size: 13px;
+}
+
+body,
+html {
+	color: #262626;
+	font-family: 'BMWTypeNextTT-Light', Arial, Helvetica, sans-serif;
+	background-color: var(--white);
+	display: flex;
+	flex-direction: column;
+}
+
+.btnfont {
+	font-family: 'BMWTypeNextTT-Bold' !important;
+}
+
+.litefont {
+	font-family: 'BMWTypeNextTT-Light' !important;
+}
+
+.strong,
+strong {
+	font-family: 'BMWTypeNextTT-Bold' !important;
+}
+
+.posrel {
+	position: relative;
+}
+
+[class*=' icon-'],
+[class^=icon-] {
+	font-family: BMW_iconFont !important;
+	speak: none;
+	font-style: normal;
+	font-weight: 400;
+	font-feature-settings: normal;
+	font-variant: normal;
+	line-height: 1;
+	text-transform: none;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale
+}
+
+.icon-shopping-cart::before {
+	content: '\e93e';
+}
+
+.icon-dealer-locator::before {
+	content: '\e943'
+}
+
+
+/*HEADER STYLE START*/
+header {width: 100%;float: left;height: 90px;min-height: 90px; position: absolute;z-index: 3; }
+.mainTitle.m40{margin-top:40px;}
+.mainTitle {font-size: 1.5em;width: 100%;float: left;text-align: center;padding: 20px 0px;line-height: 1.5;}
+.navArea {position: relative;width: 100%; float: left;border-bottom: 1px solid #fff;}
+.nav_left {float: left;}
+.nav_left ul {margin: 0px;padding: 0px;}
+.nav_left ul li {float: left;margin-right: 0px;padding: 26px 0px;line-height: 30px;border-bottom: 6px solid #fff0;}
+.nav_left ul li a {font-size: 15px;padding: 27px 20px;color: var(--white);cursor: pointer;font-family: 'BMWTypeNextTT-Bold' !important;font-weight: 400;}
+.nav_left ul li a:hover {color: var(--white);border-bottom: 6px solid var(--white);}
+.nav_left ul li a.active {color: var(--white);}
+.desktop {display: block;}
+.mobile {display: none;}
+.fixed {position: fixed;top: 0px;background: #000;z-index: 100;width: 100%;}
+.nav_right {float: right;position: relative;}
+.nav_right ul {float: left;margin: 0px;padding: 0px;}
+.nav_right ul li {float: left;margin-right: 10px;padding: 0px 0px;}
+.nav_right ul li a {color: var(--grey);border-bottom: 6px solid #fff0;padding: 17px 0px;}
+.nav_right ul li a:hover {color: var(--bluehover);border-bottom: 6px solid var(--bluehover);}
+.form-control{border-top:0px !important;border-left:0px !important; border-right:0px !important;}
+.form-control:focus{box-shadow: none !important;}
+.logo {float: left;margin-right: 30px;margin-top: 12px;}
+.logo img {width: 60px;}
+.white-bg {background: #fff;border-bottom: 1px solid #d9d9d9;}
+.icons {font-size: 48px;text-decoration: none;border-color: transparent;border-bottom-width: 4px;padding-left: 5px;padding-right: 5px;margin-top: 0;height: 100%;display: -ms-inline-flexbox;display: -webkit-inline-flex;display: inline-flex;cursor: pointer;}
+.fixed {position: fixed;top: 0px;background: #fff;z-index: 100;width: 100%;}
+.clOn {display: none;}
+.formpanel {position: relative;padding: 0px 40px 0px 25px;}
+
+/*FOOTER START HERE*/
+footer {width: 100%;float: left;background-color: #000000;padding: 30px 0px 20px;}
+.footer_up {width: 100%;float: left;}
+.social {width: 30%;float: left;margin-bottom: 0.25rem;padding-bottom: 1rem;padding-top: 2rem;}
+.social ul {width: 100%;float: left;margin: 0px;padding: 0px;}
+.social ul li {float: left;margin-right: 0.75rem;}
+.social ul li a img {height: 2em;}
+.social h4 {
+	font-size: 1.25rem;
+	line-height: 1.75rem;
+	margin-left: 10px;
+	font-weight: 300;
+	width: 100%;
+	float: left;
+}
+
+.footer_line {
+	width: 100%;
+	float: left;
+	height: 1px;
+	background: #bbb;
+}
+
+.footer_nav {
+	width: 100%;
+	float: left;
+	margin: 10px 0px;
+}
+
+.footer_nav_box {
+	width: 25%;
+	float: left;
+	padding-top: 40px
+}
+
+.footer_nav_box h4 {
+	color: #7e7e7e;
+	font-size: .625rem;
+	font-weight: 300;
+	letter-spacing: 2px;
+	line-height: .75rem;
+	margin-bottom: 1rem;
+	position: relative;
+	text-transform: uppercase;
+	;
+	width: 100%;
+	float: left;
+	margin: 0px;
+	padding: 0px;
+}
+
+.footer_nav_box ul {
+	margin: 0px;
+	padding: 20px 0px 0px 0px;
+	width: 100%;
+	float: left;
+}
+
+.footer_nav_box ul li {
+	padding: 0 0 .25rem;
+}
+
+.footer_nav_box ul li a {
+	color: #7e7e7e;
+	font-family: 'BMWTypeNextTT-Bold';
+	text-decoration: none;
+	font-size: .875rem;
+	line-height: 1.25rem;
+	font-weight: 700;
+}
+
+.footer_down {
+	width: 100%;
+	float: left;
+	background-color: #000000;
+	padding: 30px 0px 20px;
+}
+
+.footer_down p {
+	color: #7e7e7e;
+	float: left;
+	font-size: .875rem;
+	line-height: 1.25rem;
+	font-weight: 300;
+	width: 50%;
+	float: left;
+}
+
+.footer_down ul {
+	float: right;
+	text-align: right;
+}
+
+.footer_down ul li {
+	margin-right: 20px;
+	display: inline;
+}
+
+.footer_down li a {
+	font-size: .75rem;
+	font-weight: 700;
+	line-height: 1rem;
+	background: #0000;
+	color: #7e7e7e;
+	font-family: 'BMWTypeNextTT-Bold';
+}
+
+/*FOOTER END HERE*/
+
+.stxtArea {
+	width: 100%;
+	float: left;
+}
+
+.stxt {
+	width: 33%;
+	float: left;
+	text-align: center;
+}
+
+#range-calculator.noUi-target {
+	height: 150px;
+}
+
+.slideTxtArea {
+	width: 100%;
+	float: left;
+}
+
+.slideTxtArea .stxt {
+	width: 33%;
+	float: left;
+}
+
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+	-webkit-appearance: none;
+	-moz-appearance: none;
+	appearance: none;
+	margin: 0;
+}
+
+
+input {
+	border: 1px solid var(--grey) !important;
+	color: var(--grey);
+	font-size: 12px;
+}
+
+.form-control {
+	display: inherit;
+	background: transparent !important
+}
+
+select {
+	padding: 8px 10px;
+	z-index: 2;
+	position: relative;
+	font-size: 13px;
+	background: none;
+	box-shadow: none;
+	border: 1px solid var(--grey) !important;
+	border: 0px;
+	border-radius: 0px;
+	color: var(--grey);
+	border-radius: 0px;
+	border-radius: 0px;
+	appearance: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+}
+.removearrow::after{
+ background: none !important;
+}
+.selectdropdown::after {
+	content: '';
+	position: absolute;
+	z-index: 1;
+	top: 13px;
+	right: 25px;
+	width: 20px;
+	height: 20px;
+	background: url(../images/selectarrow.svg) no-repeat;
+}
+
+
+
+.modelCont {
+	width: 70%;
+	margin-left: 30%;
+	float: left;
+}
+
+.models {
+	width: 50%;
+	float: left;
+	text-align: center;
+}
+
+.modelImg {
+	margin: 10px 0px;
+}
+
+.modelImg img {
+	width: 70%;
+	max-width: 400px;
+}
+
+.modelTxt {
+	font-size: 15px;
+	/*border: 1px solid #8e8e8e;*/
+	padding: 6px 10px;
+	max-width: 200px;margin: auto;}
+.accordionoffets .table td:first-child {font-weight: 600;width: 33.3%;}
+.tab-content {width: 100%;float: left;margin-top: 20px;}
+.btn-link.collapsed {color: var(--blue) !important;text-decoration: none !important;}
+.btn-link {color: var(--blue) !important;text-decoration: none !important;}
+.tab-pane.active .show {border-bottom: 0px !important;}
+.tab-pane .head button:hover {text-decoration: none !important;}
+#footerAcc div.head {width: 100%;float: left;}
+#footerAcc div.head .btn {padding: 0px;}
+#footerAcc div.head {border-bottom: 1px solid #cfcfcf;font-family: 'BMWTypeNextTT-Bold';padding: 14px 0px;}
+#footerAcc button::after {content: "";margin-top: 5px;right:0px;background: url(../images/arrow_up.svg) no-repeat;width: 16px;height: 16px;background-size: contain;position: absolute;margin-left: 8px;}
+#footerAcc button.collapsed::after {content: "";background: url(../images/arrow-down.svg) no-repeat !important;margin-top: 5px;width: 16px;height: 16px;right:0px;background-size: contain;position: absolute;margin-left: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*TESTDRIVE FORM*/
+.contentArea,.videoArea,.formMaster{margin-top:0px;}
+.formMaster{max-width: 90%; padding-left: 20%;}
+.gradientHed{background: rgb(234,239,240);background: linear-gradient(0deg, rgba(234,239,240,0) 0%, rgba(0,0,0,1) 100%); }
+#msg{background: #eee;padding: 10px 20px;margin: 20px 0px;font-size: 14px;line-height: 18px;}
+input{width:100%;background: none;}
+select{padding:10px 1%;width:98%; font-size: 13px !important; }
+select option{padding:0px;width:100%;background: #000000;}
+.clear{clear:both;}
+.tnc{font-size:11px;padding:8px 0 0 0; color: #fff; width:100%; line-height: 25px; }
+.tnc a{font-size:11px; color: #1b69d4 !important;}
+.tnc input{float:left;margin-right:2px;width:15px; width: 25px; float: left;}
+input:focus,
+select:focus,
+textarea:focus {outline: none;box-shadow: none !important;}
+select{box-shadow: none !important;padding-right: 5%; border-radius: 0px; border-radius: 0px;appearance: none;-webkit-appearance: none;-moz-appearance: none;}
+input {padding: 10px 10px;color:#ffffff; font-size: 13px;border-radius: 0px;box-shadow: none !important;}
+
+.formMaster input::-webkit-input-placeholder {font-size: 13px !important;line-height: 3;color: #fff; opacity: .5;}
+.formMaster input[type="text"]::-moz-placeholder { color: #ffffff; }
+.formMaster input[type="text"]:-moz-placeholder { color: #ffffff; }
+
+.form100{width: 100%; float: left;}
+.ar {position: absolute;right: 10px;top: 5px;z-index: 1;}
+.ar img{width:12px !important;}
+.artop{top:1px !important; z-index: 0 !important;}
+textarea{border-radius: none;}
+.selectArea select{padding-left: 10px;}
+.formP{width:100%; float: left; margin:10px 0px;}
+.formP label{font-size: 14px; font-family:'BMWTypeNextTT-Light';color:#8E8E8E;}
+.form50,.w50{width:48%; float: left;  position: relative;}
+.form70{width:68%; float: left;}
+.form30{width: 28%; float: left;}
+.form20{width: 17%; float: left;}
+select { display: inline-block;width: 100%;white-space: nowrap;overflow: hidden !important;text-overflow: ellipsis;}
+.form25{width: 26%; float: left;}
+.form32{width:29%; float: left;}
+.marginR{margin-right: 2%;}
+.marginL{margin-left: 2%;}
+.selectauto{width: auto;}
+.mbt20{margin-bottom: 10px;}
+.autoD{padding:0px; cursor: pointer; margin-top:28px;margin-left: 10px; text-align: center; background:#1c69d4;color:#fff; float: left; }
+.autoD span{width: 100%; float: left; text-align: center;font-size: 9px; line-height: 13px;}
+.autoD img{width: 12px;}
+.tnc input{margin-top:6px;}
+.tnc span{    float: left;
+    line-height: 18px;
+    font-size: 11px;
+    margin-top: 4px;
+	width: 90%;
+}
+.im100{width:100%;}
+.mtb20{margin-bottom: 20px;}
+input,select{font-size: 13px !important;}
+select{ padding: 10px 10px; background: none; box-shadow: none;  border-radius: 0px;color: #fff; opacity: 1; }
+select {-webkit-appearance: none;-moz-appearance: none;appearance: none;}
+
+.w100{width:100%; float: left;}
+.errormess span{color:rgb(206, 8, 8); font-size: 12px;  line-height: 14px; position: absolute; bottom: -18px;}
+.tnc a{color: #fff; }
+.formContainer{width: 100%; margin-top:0px;background-repeat: no-repeat; padding:100px 0px; float: left; height: auto; background:#0c0d0d url(../images/desktop/formbg.jpg) no-repeat left 0px; background-size: cover;    background-position: 0px;}
+form{width: 60%; margin-left: 40%;}
+.heading{font-size:40px; text-transform: uppercase; line-height: 50px; margin:0px 0 20px; float: left; color: rgb(247 242 205);}
+.subheading{font-size:15px; margin:0px 0 20px; float: left;color: rgb(247 242 205);}
+.submitBtn{padding: 10px 50px;color: #fff !important; cursor: pointer !important; margin-top:20px; width: auto; border:0px;font-family:'BMWTypeNextTT-Bold'; font-size: 13px; line-height: 21px; opacity: 1 !important; float:left; background:none; border:1px solid #fff !important; }
+.submitBtn:hover{border: 2px solid #fff; }
+.blue_cta{padding: 10px 30px; color:#fff; float: left; font-size: 13px; background: #1C69D4;z-index: 2;}
+.blue_cta:hover, .blue_cta:active, .blue_cta:visited{background: #0a57b3; color: #fff !important;}
+.blue_cta:visited{background: #1C69D4;}
+
+.searchCity{margin-bottom: 20px;}
+.searchCity .frominput{padding:5px 10px;max-width: calc(100% - 40px);}
+
+.formContainer{
+	position: relative;
+}
+
+.formContainer::after{
+	content: ""; /* This is required */
+	background: rgba(0, 0, 0, 0.2);
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	z-index: 1;
+}
+form{
+	z-index: 2;
+	position: relative;
+}
+
+.car_details{width: 100%;  overflow: hidden; float: left;  height: 100vh; position: relative; }
+.car_details.x7bg{background: url(../images/desktop/x7-new.jpg) no-repeat; background-size: cover; background-position: center;}
+.car_details.i7bg{background: url(../images/desktop/7-new.jpg) no-repeat; background-size: cover; background-position: center;}
+
+.dust{width: 100%; display: none; float: left;  height: 130vh; position: absolute; z-index: 1; background: url(../images/desktop/dust.png) no-repeat; background-size: cover; background-position: center;}
+
+
+/*MASTER BANNER*/
+.master_banner{width: 100%; float: left;  height: 100vh; position: relative; background: url(../images/desktop/master-banner-x7-7series.jpg) no-repeat; background-size: cover; background-position: center;}
+.m_banner_content{width: 60%; position: absolute; z-index: 2; bottom: 50px; left: 9%;}
+.m_banner_content h2{color:#fff; font-size: 50px; margin-bottom: 10px; width: 100%; float: left;}
+.m_banner_content h3{color:#fff; text-transform: uppercase; font-size: 25px; margin-bottom: 20px;width: 100%; float: left;}
+.m_banner_content .book_t_d_cta{padding: 10px 30px; color:#fff; float: left; font-size: 13px; background: #1C69D4;}
+.m_banner_content .book_t_d_cta:hover, .book_t_d_cta:active, .book_t_d_cta:visited{background: #0a57b3;}
+
+/*TOP CONTENT*/
+.top_content{text-align: center; padding: 40px 0px; background: #000000;}
+.top_content h1{font-size: 35px; margin-bottom: 20px; color: #ffffff;}
+.top_content p{font-size: 20px; color: #ffffff; float: left;  line-height: 1.5; width: 80%; margin: 10px 10%;}
+
+/*TAB AREA*/
+.tab_inner{width: 100%;float: left;height: 80vh;}
+.tab_content{width: 100%;position: absolute; bottom: -100px; }
+.tab_content .tab_txt{width: 100%;float: left;max-width: 500px;z-index: 3; position: relative;}
+.tab_txt h2{color: #fff; font-size: 40px;}
+.tab_txt p{margin-bottom: 20px; float: left; width: 100%;}
+.tab_content .tab_txt p{margin:0px 0px 20px; color: #fff; font-size: 15px;}
+.tab_content .tab_img{width: 65%;}
+.tab_content .tab_img img{width: 100%;}
+/* Nav tabs*/
+
+.model_right_arrow{position: absolute; right:20px; top: 50%; z-index: 2; cursor: pointer;}
+.model_right_arrow:hover{opacity: .8;}
+.model_right_arrow img{height: 50px;}
+.model_left_arrow{position: absolute; left:20px; top: 50%;  z-index: 2;cursor: pointer;}
+.model_left_arrow:hover{opacity: .8;}
+.model_left_arrow img{height: 50px;}
+.tabs-content{z-index: 2;}
+
+.tabs-nav{width: 100%;float: left; padding-top:20px; display: flex;align-items: center;justify-content: center; margin-bottom: 30px; position: relative; z-index:1;}
+.tabs-nav ul {margin: 0;padding: 0px 50px; border-bottom: 1px solid #707070;}
+.tabs-nav li {display: inline-block;color: #262626;margin-right: 5px;border-bottom: 8px solid #fff0;}
+.tabs-nav a {display: block;padding: 10px 15px;color: #ffffff; font-size: 18px;}
+.tabs-nav li.active {color: #1C69D4;border-bottom: 8px solid #1C69D4;}
+.tabs-nav li.active a {color: #1C69D4;}
+.tabs-content {padding: 10px;margin-top: -1px;overflow: hidden;}
+.tabs-content IMG {margin-right: 10px;}
+.tabs-content .tab_inner:not(:first-child) {display: none;}
+
+
+/* 
+.car_details .bg-layer {
+	background-image: url('../images/desktop/x7.jpg'); 
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+   z-index: 0;
+  pointer-events: none; 
+  }
+  
+  .car_details .container,
+  .car_details .tabs-nav,
+  .car_details .tabs-content {
+	position: relative;
+	z-index: 1;
+  } */
+
+
+.owl-carousel-gallery{margin-top:30%;}
+
+.carousel-item{overflow: hidden;}
+.carousel-item img {transition: transform 0.4s ease, filter 0.3s ease;will-change: transform;}
+.carousel-item:hover img {transform: scale(1.1);cursor: zoom-in;}
+p{margin-bottom: 0px; width: 100%; float: left;}
+
+
+/*ACCESSORIES SLIDER SECTION START*/
+.acc_slider_section{width: 100%; float: left; z-index: 2;  height: 100vh; position: relative; background: url(../images/desktop/feature-bg.jpg) no-repeat; background-size: cover; background-position: center;}
+.dis_txt{font-size: 12px;}
+.highlight-slider{margin:40px 0px;}
+.owl-carousel .item {text-align: center;}
+.owl-carousel .item img {width: 100%;border-radius: 10px;}
+.highlight-slider .hidden {display: none;}
+.highlight-slider .thumb-title {margin-top: 10px; font-family: 'BMWTypeNextTT-Bold';font-size: 24px;color: #fff; position: absolute; bottom: 30px; width: 100%; text-align: center;}
+.fancybox-caption__body h4 {text-align: center;color: #fff;font-size: 18px; margin:10px 0px;font-family: 'BMWTypeNextTT-Bold';}
+.fancybox-caption__body p {text-align: center;color: #fff; font-size: 15px;}
+.owl-nav {position: absolute;top: 50%;width: 100%;transform: translateY(-50%);display: flex;justify-content: space-between;pointer-events: none; }
+.owl-nav .owl-prev,
+.owl-nav .owl-next {background: linear-gradient(45deg, #a1a1a1, #a1a1a1) !important; color: white !important;border-radius: 50%;width: 50px; height: 50px;display: flex;margin-top: -3px;align-items: center;justify-content: center;pointer-events: auto; cursor: pointer !important;font-size: 26px !important; transition: transform 0.3s ease, box-shadow 0.3s ease;position: absolute;}
+.owl-nav .owl-prev span,
+.owl-nav .owl-next span{margin-top: -5px;}
+.owl-nav .owl-prev {left: -30px; }
+.owl-nav .owl-next {right: -30px;}
+.owl-nav .owl-prev:hover,
+.owl-nav .owl-next:hover {transform: scale(1.1); box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);}
+.owl-nav .owl-prev.disabled,
+.owl-nav .owl-next.disabled {opacity: 0.5 !important; pointer-events: none !important; }
+.acc_slider_section .carousel-item {text-align: center;display: block;}
+.acc_slider_section .carousel-item img {max-width: 100%;height: auto;}
+.acc_slider_section .carousel-item h3 {margin-top: 22px;font-size: 22px; width: 100%; text-align: left;}
+.acc_slider_section .carousel-item p {font-size: 18px;margin-top: 0px;}
+
+/*ACC BOX START*/
+.acc_box{width: 100%; padding:5%; display: flex; align-items: center; justify-content: center;}
+.acc_box .acc_box_txt{width: 50%; display: flex; align-items: flex-start; gap:20px; flex-flow: column;}
+.acc_box .acc_box_txt h3{font-size: 23px;}
+.acc_box .acc_box_txt p{font-size: 15px; max-width: 60%;}
+.acc_box .acc_box_txt a{font-size: 15px; color: #fff; border:1px solid #fff; padding: 10px 20px;}
+.acc_box .acc_box_img{width: 50%;}
+.acc_box .acc_box_img img{width: 100%;}
+
+.titleBox{width: 100%;padding: 20px 0px 40px;float: left;text-align: center;display: flex;align-items: center;justify-content: center;flex-direction: row;flex-wrap: wrap;}
+.titleBox h3{font-size: 40px; color:rgb(247 242 205); width: 100%;}
+.titleBox p{font-size: 15px; color:rgb(247 242 205); width: 100%; max-width: 1000px; /* Adjust as needed */
+	margin: 0 auto;   /* Center align horizontally */
+	line-height: 1.6; }
+.discover_inner{width: 100%; height: 100vh; float: left;}
+.discover_sec{ width: 100%; float: left;  height: 100vh; position: relative; background: url(../images/desktop/feature-bg.jpg) no-repeat; background-size: cover; background-position: center;}
+.discover_boxs{width: 100%; display: flex; align-items: center; justify-content: center;column-gap: 70px;}
+.discover_boxs > div{width: 30%; min-height: 500px;  position: relative; }
+.acc_slider_section .carousel-item > a::before{background: url(../images/dark.png); position: absolute; content:''; z-index: 1; background-size: cover;left: 0px;bottom: 0px;width: 100%;height: 100%;}
+.discover_boxs > div::before{background: url(../images/dark.png); position: absolute; content:''; z-index: 1; background-size: cover;left: 0px;bottom: 0px;width: 100%;height: 100%;}
+.discover_bot{position: absolute; bottom: 0px;left:20px; z-index: 2; text-align: left;}
+.discover_bot span{font-size: 80px; color: #fff;}
+.discover_bot p{color:#fff; font-size: 18px;}
+.discover_a_inner{overflow: hidden; position: relative; float: left; width: 100%;}
+.discover_boxs .discover_a{background: url(../images/desktop/x7/feature1.jpg) no-repeat center center; background-size: cover;    width: 100%;height: 100%;position: absolute;transition: 1s ease;  }
+.discover_boxs > div:hover .discover_a{ -webkit-transform: scale(1.2,1.2);-webkit-transition: all 0.3s ease-in-out;}
+.discover_boxs .discover_b{background: url(../images/desktop/x7/feature2.jpg) no-repeat center center;background-size: cover;  width: 100%;height: 100%;position: absolute;transition: 1s ease;  }
+.discover_boxs > div:hover .discover_b{ -webkit-transform: scale(1.2,1.2);-webkit-transition: all 0.3s ease-in-out;}
+.discover_boxs .discover_c{background: url(../images/desktop/x7/feature3.jpg) no-repeat center center;background-size: cover;  width: 100%;height: 100%;position: absolute;transition: 1s ease;  }
+.discover_boxs > div:hover .discover_c{ -webkit-transform: scale(1.2,1.2);-webkit-transition: all 0.3s ease-in-out;}
+
+
+.video-parallax-wrapper {overflow: hidden;padding: 30px 0px;width: 100%; float: left; min-height: 100vh; position: relative; background: url(../images/desktop/feature-bg.jpg) no-repeat; background-size: cover; background-position: center; }
+.video-parallax {position: relative;width: 100%;float: left;}
+.video-text {position: relative;z-index: 1;}
+.video_frame{width:54%; float: left; position: relative; margin-left: 23%; overflow: hidden; height: 50vh;}
+.videocta{width: 100%; display: flex; align-items: center; justify-content: center; float: left; margin: 20px 0px; text-align: center;}
+
+
+
+#parallaxVideo {
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	min-width: 100%;
+	min-height: 100%;
+	transform: translate(-50%, -50%) scale(1);
+	object-fit: cover;
+	transition: transform 0.1s ease-out;
+  }
+
+  .parallax-scroll {
+	will-change: transform;
+	transition: transform 0.1s ease-out;
+  }
+
+  .thanks_box{
+	width: 100%;
+	float: left;
+	background: #000;
+	padding: 10px 0px;
+  }
+  .thanks_box .thanks_message{
+	color: #fff;
+  }
+
+  .terms {
+    width: 100%;
+    margin: auto;
+	background: #000;
+}
+.terms p {
+    font-size: 13px;
+    margin: 10px 0px 0px;
+    float: left;
+    width: 100%;
+	color: #fff;
+}
+.bgblack{background:#000}
+
+.terms h4 {
+    font-size: 17px;
+    float: left;
+	color: #fff;
+    width: 100%;
+    padding: 50px 0px 0px;
+    margin: 0px;
+    font-family: 'BMWTypeNextTT-Bold';
+}

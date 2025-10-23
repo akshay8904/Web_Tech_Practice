@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scrollable Image Gallery</title>
+  <style>
+    .gallery-container {
+      width: 400px;
+      overflow: hidden;
+      position: relative;
+      border: 1px solid #ccc;
+    }
+    .gallery-wrapper {
+      display: flex;
+      transition: transform 0.4s ease;
+      width: max-content;
+    }
+    .gallery-image {
+      width: 200px;
+      height: 120px;
+      object-fit: cover;
+      margin-right: 8px;
+    }
+    .arrow-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 24px;
+      background: rgba(255,255,255,0.7);
+      border: none;
+      cursor: pointer;
+      z-index: 2;
+    }
+    .arrow-left {
+      left: 2px;
+    }
+    .arrow-right {
+      right: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery-container">
+    <button class="arrow-btn arrow-left">&#8592;</button>
+    <div class="gallery-wrapper" id="gallery">
+      <img src="https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png" class="gallery-image">
+      <img src= "https://m.media-amazon.com/images/I/61YZc-HG-7L._UF894,1000_QL80_.jpg" class="gallery-image">
+      <img src=  "https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png"class="gallery-image">
+      <img src=  "https://upload.wikimedia.org/wikipedia/en/b/bd/Doraemon_character.png"class="gallery-image">
+    </div>
+    <button class="arrow-btn arrow-right">&#8594;</button>
+  </div>
+  <script>
+    const gallery = document.getElementById('gallery');
+    const leftBtn = document.querySelector('.arrow-left');
+    const rightBtn = document.querySelector('.arrow-right');
+
+    let scrollAmount = 0;
+    const scrollStep = 208; // image width + margin
+
+    leftBtn.addEventListener('click', () => {
+      scrollAmount = Math.max(0, scrollAmount - scrollStep);
+      gallery.style.transform = `translateX(-${scrollAmount}px)`;
+    });
+
+    rightBtn.addEventListener('click', () => {
+      const maxScroll = gallery.scrollWidth - 400; // container width
+      scrollAmount = Math.min(maxScroll, scrollAmount + scrollStep);
+      gallery.style.transform = `translateX(-${scrollAmount}px)`;
+    });
+  </script>
+</body>
+</html>

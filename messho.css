@@ -1,0 +1,117 @@
+.logo{
+    position: relative;
+    height: 45px;
+}
+img{
+    height: 220px;
+    position: relative;
+    padding-bottom: 0px;
+    left: 25px;
+    bottom: 67px;
+
+}
+header{
+    padding-top: 10px;
+    padding-bottom: -190px;
+}
+.i1{
+    position: relative;
+    left:260px ;
+    bottom: 30px;
+    height: 10px;
+    width: 710px;
+    border-radius: 3px;
+    border: 1px solid;
+    padding: 20px;
+    
+    
+}
+svg{
+     position: relative;
+    left:350px ;
+    bottom: 35px;
+}
+.a1{
+    position: relative;
+    left: 250px;
+    bottom: 30px;
+    padding-left: 100px;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.a2{
+    position: relative;
+    left: 250px;
+    bottom: 30px;
+    padding-left: 100px;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.a3{
+    position: relative;
+    left: 240px;
+    bottom: 30px;
+    padding-left: 100px;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.a4{
+    position: relative;
+    left: 240px;
+    bottom: 30px;
+    padding-left: 100px;
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+big{
+    font-weight:normal;
+    color:darkgrey;
+}
+nav{
+    padding-top: 0px;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 45px;
+    display: flex;
+    box-shadow: 0px 10px 10px gainsboro;
+    padding-left: 0px;
+}
+.b{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+}
+nav a:hover{
+
+    color: rgb(156, 6, 123);
+    padding-bottom: 6px;
+    border-bottom: 2px solid rgb(160, 5, 114);
+    position: relative;
+    top: 5.5px;
+}
+hr{
+    padding-top: 0px;
+    padding-bottom: 0px ;
+}
+.im2{
+    height: 600px;
+    width: 1850px;
+    position: relative;
+    right: 290px;
+
+    top:5px;
+    padding-right: 0px;
+    padding-left: 0px;
+    display: flex;
+    justify-content: center;
+
+}

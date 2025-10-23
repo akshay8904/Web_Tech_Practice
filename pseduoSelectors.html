@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{
+            font-size: 30px;
+            text-indent: 50px;
+        }
+        .p1::first-line{
+
+            font-weight: bold;
+            color: red;
+        }
+        .p2::first-letter{
+            font-size: 50px;
+            font-weight: bolder;
+        }
+        h1{
+            text-align: center;
+            font-size: 100px;
+            
+        }
+        .h::first-letter{
+            font-size: 110px;
+            color: aquamarine;
+        }
+        h1::before{
+            content: " HEllo all ";
+            content: url(./medi.html/cake.jpeg);
+
+        }
+        h1::after{
+            content: " BTM ";
+            content: url( /medi.html/cake.jpeg);
+        }
+        input{
+            font-size: 40px;
+            height: 60px ;
+            width: 300px;
+            color: red;
+        }
+        input::placeholder{
+            color: blue;
+
+        }
+        #as::first-line{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+
+
+        }
+        #as::first-letter{
+            font-size: 100px;
+            color: chartreuse;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bolder;
+        
+            
+        }
+        #as::before{
+             content:"This is";
+        }
+
+    </style>
+</head>
+<body bgcolor="yellow">
+    <input  placeholder="HAPPY BIRTHDAY"  type="text">
+    <h1 class="h"> Qspiders </h1>
+    <p  class="p1">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit mollitia, explicabo nostrum commodi, numquam beatae quos et iusto, molestias quaerat dolorem blanditiis! Asperiores aliquam voluptatibus, exercitationem ab nobis impedit facere.</p>
+    <p class="p2">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Officia ullam accusamus repudiandae cupiditate labore, aut quibusdam maxime libero praesentium odio eum veniam, deleniti ipsam cum quia explicabo ex atque porro?
+    </p>
+    <p id="as">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ducimus numquam omnis laboriosam, impedit labore quo cum saepe nisi voluptatem, nobis expedita minima nostrum suscipit consequatur, repellendus aliquid temporibus eum dolorem.</p>
+</body>
+</html>

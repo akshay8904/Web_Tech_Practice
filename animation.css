@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fff;
+    }
+    .ball {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background-color: #FF5722;
+      
+    }
+
+    
+    }
+  </style>
+</head>
+<body>
+  <div class="ball"></div>
+</body>
+</html>

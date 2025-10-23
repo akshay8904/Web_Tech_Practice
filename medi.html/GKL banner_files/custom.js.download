@@ -1,0 +1,34 @@
+$(document).ready(function() {
+
+
+  //MOBILE MENU
+  $('.menu').hide();
+  $('#mobile-hamburger').click(function() {
+    $(this).toggleClass('open');
+    $('.menu').slideToggle();
+    $('body').toggleClass('hiddenOverflow');
+    $("header").toggleClass('topfixed');
+  });
+  setTimeout(function() {
+    $(".mainTitle").removeClass("blinkTxt");
+  }, 3000);
+
+
+  $('.tabs-nav a').click(function() {
+
+    // Check for active
+    $('.tabs-nav li').removeClass('active');
+    $(this).parent().addClass('active');
+
+    // Display active tab
+    let currentTab = $(this).attr('href');
+    $('.tabs-content .tab_inner').hide();
+    $(currentTab).show();
+
+    return false;
+  });
+
+
+ 
+  
+});

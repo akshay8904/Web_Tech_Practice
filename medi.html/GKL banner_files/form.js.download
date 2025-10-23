@@ -1,0 +1,210 @@
+$(document).ready(function() {
+    
+  $('.errormess').hide();
+  var cform = '#form';
+  var res = "";
+  $(cform + ' input[type=submit]').click(function () {
+    if (!validateform(cform)) {
+      return false;
+    } else {
+      var FinancialServicesInterested = "No";
+      if ($("#FinancialServicesInterested").is(":checked")) {
+        var FinancialServicesInterested = "Yes";
+      }
+      var optionText = $("#bmw_series option:selected").text();
+
+      var url = "/bmw-lead-submit";
+      var bmw_salutation = $("#bmw_salutation").val();
+      var bmw_firstname = $("#bmw_firstname").val();
+      var bmw_lastname = $("#bmw_lastname").val();
+      var bmw_series = $("#bmw_series").val();
+      var bmw_cityid = $("#bmw_cityid").val();
+      var bmw_email = $("#bmw_email").val();
+      var bmw_mobile1 = $("#bmw_mobile1").val();
+      var bmw_baseurl = $("input[name=bmw_baseurl]").val();
+      var bmw_leadsource = $("input[name=bmw_leadsource]").val();
+      var campaing_id = $("input[name=campaing_id]").val();
+      var bmw_adformat = $("input[name=bmw_adformat]").val();
+      var bmw_subcampaign = $("input[name=bmw_subcampaign]").val();
+      if (bmw_series == "bmwi4") {
+        campaing_id = "The-i4-Register-Your-Interest";
+      }
+      if (bmw_series == "bmwi5m60xdrive") {
+        campaing_id = "The-i5-M60-Register-Your-Interest";
+      }
+      //console.log(campaing_id , bmw_series);
+      //return false;
+      var dataString = 'campaing_id=' + campaing_id + '&bmw_salutation=' + bmw_salutation + '&bmw_firstname=' + bmw_firstname +
+        '&bmw_lastname=' + bmw_lastname + '&bmw_series=' + bmw_series + '&bmw_email=' + bmw_email + '&bmw_mobile1=' + bmw_mobile1 +
+        '&bmw_leadsource=' + bmw_leadsource + '&platform=' + bmw_adformat + '&subcampaign=' + bmw_subcampaign + '&bmw_cityid=' + 
+        bmw_cityid + '&FinancialServicesInterested=' + FinancialServicesInterested + '&bmw_baseurl=' + bmw_baseurl;
+
+      $('input[type=submit]').hide();
+      $('#loader').show();
+      $.ajax({
+        type: "POST",
+        url: url,
+        data: dataString,
+        cache: false,
+        success: function (response) {
+          let res = "";
+      
+          if (response.status === "success") {
+            $("#bmw_email").val('');
+            $("#bmw_mobile1").val('');
+            $("#bmw_firstname").val('');
+            $("#bmw_lastname").val('');
+            $('input[type=submit]').show();
+            $('#loader').hide();
+            //res = "Thank you for registering your interest in " + optionText + ". Your request has been submitted successfully and our representative will contact you shortly.";
+            window.location.href ="thankyou.html?result=" + optionText;
+
+          }
+      
+          else if (response.status === "duplicate") {
+            res = "Duplicate Entry";
+          }
+      
+          else if (response.status === "error") {
+            switch (response.message) {
+              case "Invalid City":
+                $('#bmw_cityid').val('');
+                res = "Please enter valid City.";
+                break;
+              case "Invalid Series":
+                $('#bmw_series').val('');
+                res = "Please select valid Series.";
+                break;
+              case "Validation Fail":
+                $('#loader').hide();
+                $('input[type=submit]').show();
+                if (Array.isArray(response.errors)) {
+                  res = "Validation errors:\n" + response.errors.join('\n');
+                } else {
+                  res = "Validation failed.";
+                }
+                break;
+              default:
+                res = "Got some error. Try again!";
+            }
+          }
+      
+          else {
+            res = "Unexpected response. Try again!";
+          }
+      
+          $("#msg").show();
+          showRes(res);
+        },
+      
+        error: function (jqXHR, textStatus, errorThrown) {
+          let res = "Got some error. Try again!";
+          showRes(res);
+        }
+      });
+      return false;
+    }
+  });
+  $(cform + ' input,' + cform + ' select').change(function () {
+    validatefield(cform, $(this).attr('id'));
+  });
+  $('.digitonly').keyup(function () {
+    $(this).val(function (index, oldVal) {
+      return oldVal.replace(/[^\d]/g, '');
+    });
+  });
+  $('.textonly').keyup(function () {
+    $(this).val(function (index, oldVal) {
+      return oldVal.replace(/[^[a-zA-Z ]*$/, '');
+    });
+  });
+});// JavaScript Document
+function showRes(result) {
+  $("#msg span").text(result);
+  $('input[type=submit]').show();
+  $('#loader').hide();
+  // setTimeout(function () {
+  //   $('#msg').hide();
+  // }, 4000);
+}
+function validatefield(cform, tval) {
+  //console.log(tval);
+  var ret = 0;
+  $(cform + ' input,' + cform + ' select').each(function () {
+    if ($(this).attr('id') == tval) {
+      $('.errormess').hide();
+      $('.checkerror').hide();
+      if ($(this).hasClass('required')) {
+        var cval = $(this).val().trim();
+        if (cval == "") {
+          $(this).parent().children('.errormess').show(); 
+          ret = 1;
+        } else {
+          if ($(this).hasClass('emailcheck')) {
+            if (!isEmail($(this).val().trim())) {
+              $(this).parent().children('.errormess').show(); 
+              ret = 1;
+            }
+          } else if ($(this).hasClass('mobilecheck')) {
+            if ($(this).val().trim().length < 10) {
+              $(this).parent().children('.errormess').show(); 
+              ret = 1;
+            }
+          } else if ($(this).hasClass('checkbox')) {
+            if (!$(this).is(":checked")) {
+              $('.checkerror').show();
+              ret = 1;
+            }
+          }
+        }
+        //console.log($(this).attr('id') + ', ' + cval);
+      }
+    }
+  });
+  if (ret == 1) {
+    return false;
+  } else {
+    return true;
+  }
+}
+function validateform(cform) {
+  var ret = 0;
+  $('.errormess').hide();
+  $('.checkerror').hide();
+  $(cform + ' input,' + cform + ' select').each(function () {
+    if ($(this).hasClass('required')) {
+      var cval = $(this).val().trim();
+      if (cval == "") {
+        $(this).parent().children('.errormess').show(); 
+        ret = 1;
+      } else {
+        if ($(this).hasClass('emailcheck')) {
+          if (!isEmail($(this).val().trim())) {
+            $(this).parent().children('.errormess').show(); 
+            ret = 1;
+          }
+        } else if ($(this).hasClass('mobilecheck')) {
+          if ($(this).val().trim().length < 10) {
+            $(this).parent().children('.errormess').show(); 
+            ret = 1;
+          }
+        } else if ($(this).hasClass('checkbox')) {
+          if (!$(this).is(":checked")) {
+            $(this).parent().children('.errormess').show(); 
+            ret = 1;
+          }
+        }
+      }
+      console.log($(this).attr('id') + ', ' + cval);
+    }
+  });
+  if (ret == 1) {
+    return false;
+  } else {
+    return true;
+  }
+}
+function isEmail(email) {
+  var regex = /^([a-zA-Z0-9_.+-])+\@(([a-zA-Z0-9-])+\.)+([a-zA-Z0-9]{2,4})+$/;
+  return regex.test(email);
+}
